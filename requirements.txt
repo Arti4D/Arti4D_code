@@ -1,0 +1,10 @@
+torch>=1.9.0
+numpy>=1.19.0,<1.24.0  # numpy 1.24+ incompatible with chumpy
+scipy>=1.5.0
+smplx>=0.1.28
+open3d>=0.18.0
+opencv-python>=4.5.0
+imageio>=2.9.0
+tqdm>=4.60.0
+chumpy>=0.70  # Install with: pip install --no-build-isolation chumpy
+
